@@ -1,0 +1,8 @@
+{
+  "name": "hospitality-brief",
+  "version": "1.0.0",
+  "description": "Weekly Ecommerce Hospitality Intelligence Brief",
+  "engines": {
+    "node": "18.x"
+  }
+}
